@@ -135,9 +135,7 @@ export default function About() {
     [events]
   );
 
-  // ✅ ✅ ✅ Upcoming Highlights — 9 أحداث فقط، كل منها بصورته الفريدة من المصدر الرسمي
   const upcomingHighlights = [
-    // 🎓 TECHNICAL / ACADEMIC (3)
     {
       id: 1,
       title: "PhD Summer School: Building theory in STEM education research",
@@ -169,7 +167,6 @@ export default function About() {
       image: "https://mau.se/contentassets/ff1c1563f1454d6ba95370a2716de26b/poliskonferens_siluett.jpg?w=770&h=433&mode=crop&quality=10", // ✅ صورة خاصة بالحدث
     },
 
-    // 🎭 CULTURAL (3)
     {
       id: 4,
       title: "Annual Academic Celebration and Ceremony 2025",
@@ -201,7 +198,6 @@ export default function About() {
       image: "https://mau.se/contentassets/4e8e9d4e4e4e4e4e4e4e4e4e4e4e4e4e/unic-malmo4-webb.jpg?w=770&h=433&mode=crop&quality=10", // ✅ صورة خاصة بالحدث
     },
 
-    // ⚽ SPORTS / COMMUNITY (3)
     {
       id: 7,
       title: "Migration seminar: Children and youth empowerment through sports",
@@ -242,7 +238,6 @@ export default function About() {
 
   return (
     <div className="container my-4">
-      {/* Hero Section */}
       <div className="d-flex align-items-center">
   <img 
     src="/images/mau_en_logotype.svg" 
@@ -261,7 +256,6 @@ export default function About() {
         {COLLEGE_DATA.name}, {COLLEGE_DATA.location}. Founded in {COLLEGE_DATA.founded}.
       </p>
 
-      {/* Recognitions */}
       <div className="kpis">
         {COLLEGE_DATA.recognitions.map((r, i) => (
           <div key={i} className="kpi">{r}</div>
@@ -269,7 +263,6 @@ export default function About() {
       </div>
       <div className="divider"></div>
 
-      {/* Upcoming Highlights — بدون أي تكرار، كل صورة فريدة */}
       <div className="row g-4 mt-3">
         <div className="col-md-7">
           <h2 className="h5">Upcoming Highlights</h2>
@@ -357,7 +350,6 @@ export default function About() {
         </div>
       </div>
 
-      {/* Traditions — لم يتغير */}
       <div className="section">
         <h2 className="h5">Traditions</h2>
         <ul>
@@ -368,7 +360,6 @@ export default function About() {
         </ul>
       </div>
 
-      {/* Vision & Strategy — لم يتغير */}
       <div className="section">
         <h2 className="h5">Vision & Strategy</h2>
         <p>{STRATEGY.vision}</p>
@@ -378,13 +369,11 @@ export default function About() {
         <ul>{STRATEGY.focus_areas.map((f, i) => <li key={i}>{f}</li>)}</ul>
       </div>
 
-      {/* Calendar (Kalendr) — لم يتغير */}
       <div className="section">
         <h2 className="h5">Event Timeline (Monthly Calendar)</h2>
         <Kalendr events={events} />
       </div>
 
-      {/* Alumni — لم يتغير */}
       <div className="section">
         <h2 className="h5">Alumni & Friends</h2>
         <ul>
@@ -408,7 +397,6 @@ export default function About() {
         </a>
       </div>
 
-      {/* Contact — لم يتغير */}
       <div className="section">
         <h2 className="h5">Contact</h2>
         <p><strong>Email:</strong> {CONTACTS.email}</p>
