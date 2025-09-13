@@ -1,12 +1,10 @@
-/* src/styles/Registration.css */
-
 .registration-container {
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 80vh; /* Adjust as needed */
+  min-height: 80vh;
   padding: 20px;
-  background-color: #f8f9fa; /* Light background */
+  background-color: #f8f9fa; 
 }
 
 .registration-card {
@@ -133,7 +131,6 @@
   font-size: 80%;
 }
 
-/* Responsive adjustments */
 @media (max-width: 576px) {
   .registration-card {
     padding: 20px;

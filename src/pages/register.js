@@ -1,7 +1,6 @@
-// src/pages/Registration.jsx
 import React from 'react';
-import { Link } from 'react-router-dom'; // لربط مع صفحة أخرى إذا لزم
-import '../styles/Registration.css'; // ملف التنسيق (سننشئه لاحقاً)
+import { Link } from 'react-router-dom';
+import '../styles/Registration.css';
 
 const Registration = () => {
   return (
@@ -15,7 +14,6 @@ const Registration = () => {
         </div>
 
         <form className="registration-form">
-          {/* Name Field */}
           <div className="form-group">
             <label htmlFor="fullName">Full Name</label>
             <input
@@ -24,11 +22,9 @@ const Registration = () => {
               name="fullName"
               placeholder="Enter your full name"
               className="form-control"
-              // onChange, value, etc. for functionality can be added later if needed for demo
             />
           </div>
 
-          {/* Email Field */}
           <div className="form-group">
             <label htmlFor="email">Email Address</label>
             <input
@@ -40,7 +36,6 @@ const Registration = () => {
             />
           </div>
 
-          {/* User Type Field */}
           <div className="form-group">
             <label htmlFor="userType">I am a...</label>
             <select id="userType" name="userType" className="form-control">
@@ -53,7 +48,6 @@ const Registration = () => {
             </select>
           </div>
 
-          {/* Event Interest (Optional/Example) */}
           <div className="form-group">
             <label htmlFor="eventInterest">Event Category of Interest</label>
             <select id="eventInterest" name="eventInterest" className="form-control">

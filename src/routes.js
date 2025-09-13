@@ -5,8 +5,8 @@ import Gallery from "./pages/Gallery";
 import FavoritesPage from "./pages/FavoritesPage";
 import Feedback from "./pages/Feedback";
 import Contact from "./pages/Contact";
-import Calendar from "./pages/calendar";   // لاحظ الاسم small
-import Register from "./pages/register";   // لاحظ الاسم small
+import Calendar from "./pages/calendar"; 
+import Register from "./pages/register";
 
 import "./styles/pageTransitions.css";
 
@@ -22,7 +22,6 @@ export const PATHS = {
   REGISTER: "/register",
 };
 
-// تعريف الراوتات
 const routes = [
   { path: PATHS.HOME, element: <Home /> },
   { path: PATHS.ABOUT, element: <About /> },

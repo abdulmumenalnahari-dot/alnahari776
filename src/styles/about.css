@@ -262,10 +262,6 @@
     font-size: 0.65rem;
   }
 }
-
-/* ========================
-   GENERAL STYLES
-======================== */
 * {
   margin: 0;
   padding: 0;
@@ -284,10 +280,6 @@ body {
   margin: 0 auto;
   padding: 40px 20px;
 }
-
-/* ========================
-   HERO SECTION
-======================== */
 .about-hero {
   font-weight: 700;
   font-size: 2.8rem;
@@ -322,9 +314,6 @@ body {
   filter: grayscale(0%);
 }
 
-/* ========================
-   KPIs & DIVIDER
-======================== */
 .kpis {
   display: flex;
   flex-wrap: wrap;
@@ -359,9 +348,6 @@ body {
   margin: 50px 0;
 }
 
-/* ========================
-   CARD GRID (Upcoming Highlights)
-======================== */
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -456,10 +442,6 @@ a.small:hover {
   color: #0b5ed7 !important;
   text-decoration: underline;
 }
-
-/* ========================
-   SECTION TITLES
-======================== */
 .section h2 {
   font-size: 1.8rem;
   color: #1f2937;
@@ -515,10 +497,6 @@ a.small:hover {
   color: #0b5ed7;
   text-decoration: underline;
 }
-
-/* ========================
-   ORGANIZERS & CTA
-======================== */
 .org-list {
   list-style: none;
   margin: 0;
@@ -578,9 +556,6 @@ a.small:hover {
   border-color: #0d6efd;
 }
 
-/* ========================
-   CALENDAR (kalendr.js) — تحسينات بصرية
-======================== */
 .kalendr-container {
   margin: 50px 0;
   background: white;
@@ -666,11 +641,11 @@ a.small:hover {
 .kalendr-day-events {
   max-height: 70px;
   overflow-y: auto;
-  scrollbar-width: none; /* Firefox */
+  scrollbar-width: none;
 }
 
 .kalendr-day-events::-webkit-scrollbar {
-  display: none; /* Chrome/Safari */
+  display: none; 
 }
 
 .kalendr-event {
@@ -732,10 +707,6 @@ a.small:hover {
   margin-right: 8px;
   border: 1px solid #ccc;
 }
-
-/* ========================
-   MODAL (Kalendr Modal)
-======================== */
 .kalendr-modal-overlay {
   position: fixed;
   top: 0;
@@ -819,9 +790,7 @@ a.small:hover {
   background: #0b5ed7;
 }
 
-/* ========================
-   FOOTER
-======================== */
+
 footer {
   text-align: center;
   margin-top: 80px;
@@ -831,9 +800,6 @@ footer {
   font-size: 0.9rem;
 }
 
-/* ========================
-   RESPONSIVE
-======================== */
 @media (max-width: 768px) {
   .container {
     padding: 20px;
@@ -896,7 +862,6 @@ footer {
     font-size: 1.6rem;
   }
 }
-/* HIDDEN BACKGROUND TEXTURE */
 body::before {
   content: "";
   position: fixed;
